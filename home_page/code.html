@@ -1,0 +1,677 @@
+<!doctype html>
+
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Digital Atelier | Modern Curated Commerce</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#3525cd",
+              "surface-container-low": "#f3f4f5",
+              "on-background": "#191c1d",
+              "on-secondary-fixed": "#002109",
+              "surface-tint": "#4d44e3",
+              "on-tertiary-container": "#ffd4a4",
+              "on-primary-fixed-variant": "#3323cc",
+              "surface-container-high": "#e7e8e9",
+              "on-surface-variant": "#464555",
+              "on-secondary": "#ffffff",
+              surface: "#f8f9fa",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#f8f9fa",
+              "on-error": "#ffffff",
+              "on-surface": "#191c1d",
+              "on-error-container": "#93000a",
+              "surface-variant": "#e1e3e4",
+              "secondary-fixed-dim": "#4ae176",
+              "surface-dim": "#d9dadb",
+              "on-tertiary-fixed": "#2a1700",
+              error: "#ba1a1a",
+              "on-primary": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-secondary-container": "#007432",
+              "tertiary-container": "#885500",
+              "inverse-surface": "#2e3132",
+              "tertiary-fixed": "#ffddb8",
+              "inverse-on-surface": "#f0f1f2",
+              "secondary-fixed": "#6bff8f",
+              outline: "#777587",
+              "surface-container-highest": "#e1e3e4",
+              background: "#f8f9fa",
+              "primary-container": "#4f46e5",
+              "surface-container": "#edeeef",
+              "tertiary-fixed-dim": "#ffb95f",
+              secondary: "#006e2f",
+              "on-primary-fixed": "#0f0069",
+              "on-primary-container": "#dad7ff",
+              "primary-fixed": "#e2dfff",
+              tertiary: "#684000",
+              "primary-fixed-dim": "#c3c0ff",
+              "on-tertiary": "#ffffff",
+              "on-secondary-fixed-variant": "#005321",
+              "on-tertiary-fixed-variant": "#653e00",
+              "inverse-primary": "#c3c0ff",
+              "secondary-container": "#6bff8f",
+              "outline-variant": "#c7c4d8",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            fontFamily: {
+              headline: ["Plus Jakarta Sans"],
+              body: ["Inter"],
+              label: ["Inter"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      h1,
+      h2,
+      h3,
+      .brand-font {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container"
+  >
+    <!-- TopNavBar Component -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-950/70 backdrop-blur-md shadow-sm dark:shadow-none"
+    >
+      <div
+        class="max-w-7xl mx-auto px-8 flex justify-between items-center h-20"
+      >
+        <div
+          class="text-2xl font-bold text-indigo-700 dark:text-indigo-300 tracking-tight"
+        >
+          Digital Atelier
+        </div>
+        <div class="hidden md:flex items-center space-x-8">
+          <a
+            class="text-indigo-600 dark:text-indigo-400 border-b-2 border-indigo-600 pb-1 font-['Plus_Jakarta_Sans'] tracking-tight transition-colors"
+            href="#"
+            >Shop</a
+          >
+          <a
+            class="text-slate-600 dark:text-slate-400 font-['Plus_Jakarta_Sans'] tracking-tight hover:text-indigo-500 dark:hover:text-indigo-300 transition-colors"
+            href="#"
+            >About</a
+          >
+          <a
+            class="text-slate-600 dark:text-slate-400 font-['Plus_Jakarta_Sans'] tracking-tight hover:text-indigo-500 dark:hover:text-indigo-300 transition-colors"
+            href="#"
+            >Categories</a
+          >
+        </div>
+        <div class="flex items-center space-x-6">
+          <div class="relative group">
+            <span
+              class="material-symbols-outlined text-slate-600 dark:text-slate-400 cursor-pointer hover:text-indigo-500 transition-colors"
+              data-icon="person"
+              >person</span
+            >
+          </div>
+          <div class="relative group">
+            <span
+              class="material-symbols-outlined text-slate-600 dark:text-slate-400 cursor-pointer hover:text-indigo-500 transition-colors"
+              data-icon="shopping_cart"
+              >shopping_cart</span
+            >
+            <span
+              class="absolute -top-2 -right-2 bg-primary text-on-primary text-[10px] font-bold h-4 w-4 rounded-full flex items-center justify-center"
+              >2</span
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="pt-20">
+      <!-- Hero Section: The Editorial Workspace -->
+      <section
+        class="relative min-h-[870px] flex items-center overflow-hidden bg-surface"
+      >
+        <div
+          class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full"
+        >
+          <div class="lg:col-span-6 z-10">
+            <span
+              class="inline-block px-4 py-1.5 mb-6 text-xs font-bold tracking-widest uppercase bg-secondary-container text-on-secondary-container rounded-full"
+              >New Collection 2024</span
+            >
+            <h1
+              class="text-5xl lg:text-7xl font-extrabold leading-[1.1] text-on-surface mb-6 tracking-tight"
+            >
+              Crafted for the
+              <span class="text-primary italic">Modern</span> Creator.
+            </h1>
+            <p
+              class="text-lg text-on-surface-variant max-w-xl mb-10 leading-relaxed"
+            >
+              Discover a curated sanctuary of premium digital tools and physical
+              essentials designed to elevate your daily workflow and aesthetic
+              living.
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <button
+                class="px-8 py-4 bg-gradient-to-br from-primary to-primary-container text-on-primary font-semibold rounded-full shadow-lg shadow-primary/20 active:scale-95 transition-all duration-200"
+              >
+                Shop Now
+              </button>
+              <button
+                class="px-8 py-4 border-2 border-outline-variant text-on-surface font-semibold rounded-full hover:bg-surface-container-low active:scale-95 transition-all duration-200"
+              >
+                View Lookbook
+              </button>
+            </div>
+          </div>
+          <div class="lg:col-span-6 relative h-[600px] w-full">
+            <div
+              class="absolute inset-0 bg-surface-container-low rounded-[2rem] transform rotate-3"
+            ></div>
+            <img
+              alt="Premium Laptop and Workspace"
+              class="absolute inset-0 w-full h-full object-cover rounded-[2rem] shadow-2xl transition-transform hover:scale-[1.02] duration-500"
+              data-alt="Minimalist high-end desk setup with a sleek laptop, artisan ceramic mug, and a single green leaf in a glass vase, soft natural morning light"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3pMcJZ-HwtRZHu4qzCnNTQDtvutiw_2KWJiWTrOcfq6Lzpe11XxSX9G0oaAA2m7nvbM2E4BaurU_jqiDHj9j3uEDaQz62UXaaaBBeSIcsmXsexmqM1EKlTGgmDeK1lL9lPgCkDV4v7zt_Vw5d9AP98V2te8kdxbbdD3ofjnGSRz0mBi8OKMHVVjuikxcmAZtbzpYhmO3caFf-6Tyz6oRvffq1w_b1LKurgxTIz5jqlqpWMpwQKC5nzlke92LtPwKq9RfB6QIv42y2"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- Categories: Asymmetric Bento Grid -->
+      <section class="py-24 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-8">
+          <div class="flex justify-between items-end mb-12">
+            <div>
+              <h2 class="text-3xl font-bold tracking-tight text-on-surface">
+                Curated Categories
+              </h2>
+              <p class="text-on-surface-variant mt-2">
+                Explore our hand-picked selections for your atelier.
+              </p>
+            </div>
+            <a
+              class="text-primary font-semibold hover:underline decoration-2 underline-offset-4"
+              href="#"
+              >Explore All</a
+            >
+          </div>
+          <div
+            class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-6 h-[600px]"
+          >
+            <div
+              class="md:col-span-2 md:row-span-2 relative overflow-hidden rounded-xl group cursor-pointer bg-surface-container-lowest"
+            >
+              <img
+                alt="Apparel"
+                class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                data-alt="Editorial close-up of high-quality sustainable linen fabric in neutral beige tones with soft shadows and textures"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-IC-xqZvWdmpemw1PIh0QeAltLb8RGROCCVwxlv_5nGbzzuUYi2Igb6flnIR9PnMKbJQ_M-ebokBIdFy-awLu8tfoupJbjxCnfitwOh4Xcy3xYDgGQ4chHtKQWw1fMz1_5X2jB5gN2b8w8yquQWRFiY3E3HndTRI1LGB8xuDS31HtGjHqV421R0U1ydEb9kK4mCPwPsiTrcFZcmUY290oT_mS3O1bDfttX-UpveoCPwrBfFemhDVu31y7fAWOrShqam51tr_aPe2y"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-8"
+              >
+                <h3 class="text-white text-2xl font-bold">
+                  Apparel &amp; Textiles
+                </h3>
+                <p class="text-white/80 text-sm mt-1">
+                  Consciously crafted garments
+                </p>
+              </div>
+            </div>
+            <div
+              class="md:col-span-2 relative overflow-hidden rounded-xl group cursor-pointer bg-surface-container-lowest"
+            >
+              <img
+                alt="Tech Accessories"
+                class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                data-alt="Minimalist black tech accessories including a wireless charger and sleek headphones on a dark slate surface"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6hwlPkyaJHp7bXBQcV9jfzpUVWg6wXf_YVQ9Q4qvPuSFQuM0gXv0ryHZ3znNQg3ko4Bc2XT84rXgw1tWo4B7sx1RZE22Ug6KKwjzoqjCRpddRf1oF7OUnw86WNnjYVATDb7Y1JqrqKFUU-vmZ1MxR5ZEPx8YjOR93zuR8sJbGEQbXktAxaA18gbW4skvU8m-bBLcj95AERFvG9QMwERUi-zrPMt2KHgd6wtuQK-IwwRgj3-K2usYjZzi3AcnizcKLtHLBA28bdgfo"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-8"
+              >
+                <h3 class="text-white text-xl font-bold">Tech Essentials</h3>
+              </div>
+            </div>
+            <div
+              class="relative overflow-hidden rounded-xl group cursor-pointer bg-surface-container-lowest"
+            >
+              <img
+                alt="Stationery"
+                class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                data-alt="High-end leather bound notebook and a designer brass fountain pen on a clean white background"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmmw2WZIkx59RCMYjcKdFVCR_oIZcMTLmMVQXbH_ahPSFmzLFdEdNysmhw_NIl0Vx-yVxP4K3AcyySD1ae1ZtqTOj_ui-AokXoRPGuuu76WviTbPcWxKn2wiZUTSs-rBHc4D0hliQ6jVv6UUv8HBgUIL9D0iVmuaKvhFE_QLgoII9e4nIIg2eiC6xmN3TOlq1RQBca6h8RI4HjDwWNvzolVKprDczrD4s-e36qj_6Jo7pd7ok74juT2G9el368-yvVUH4y83-kFa-7"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-6"
+              >
+                <h3 class="text-white font-bold">Stationery</h3>
+              </div>
+            </div>
+            <div
+              class="relative overflow-hidden rounded-xl group cursor-pointer bg-surface-container-lowest"
+            >
+              <img
+                alt="Lighting"
+                class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                data-alt="Contemporary minimalist floor lamp with a warm soft glow in a modern living room setting"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl4_u7M-iPh3su3UelA38chT1bG7a5uDvk69fUGSHlcF9M47-fOJwb4nOrYZzLS-xWjuG8fPbLmcIpFKrcAEWHysww-Gog_cXqHEi_ebTwALlDhrEoelX0eX4EHcvgJq3pmsHOJb6A4QeBxwG7Vg_eA_mzAfdK_Y0y6txRYhIJo2YOzL3HFzJD64OgYG5b1fkxx4Bo9tqbtJAV4kNL8dcwPfFX6m-CPTaVg3YeChyDY7wnaE_O1Bk8iwl7I9q65xZ-E_NtUCjnOfJB"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-6"
+              >
+                <h3 class="text-white font-bold">Ambient Lighting</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Featured Products: Tonal Layering -->
+      <section class="py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-8">
+          <div class="text-center mb-16">
+            <h2 class="text-4xl font-extrabold tracking-tight text-on-surface">
+              The Atelier Selects
+            </h2>
+            <p class="text-on-surface-variant mt-4 text-lg">
+              Finest essentials, chosen for performance and soul.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Product Card 1 -->
+            <div
+              class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm group hover:shadow-xl transition-all duration-300"
+            >
+              <div class="aspect-[4/5] relative bg-surface-container-low">
+                <img
+                  alt="Smart Watch"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Sleek silver smartwatch with a white band centered on a soft grey background with sharp shadows"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyseK5C0Toh3bMpN7Rs9g31Krw22T1_6WRlMdUEEfRbUXoHJqywVUdQHGREcW15GzfNA14o305WGBy-1qetads_Ap4nKGK4qlEBARLs7NOw2Kt8cdvTsxfnGHhLy5IootfG0-lE5G4kN8dwEEHfEn0uzITfwzFud4ip5tQZsMu_jUFgoKgo8LZfoybkcpMNKLyv05QLCgYP04_Qd5ab6zG4z4R7oMw223FQDYHkRHo2lTzgpuPlM8Mb6igxD-4hNeTXkFQM5-_nrUZ"
+                />
+                <button
+                  class="absolute bottom-4 right-4 bg-primary text-on-primary p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0 duration-300"
+                >
+                  <span
+                    class="material-symbols-outlined"
+                    data-icon="add_shopping_cart"
+                    >add_shopping_cart</span
+                  >
+                </button>
+              </div>
+              <div class="p-6">
+                <span
+                  class="text-xs font-bold text-secondary tracking-wider uppercase"
+                  >New Arrival</span
+                >
+                <h3 class="text-on-surface font-semibold mt-1">
+                  Atelier Chronos v2
+                </h3>
+                <div class="flex justify-between items-center mt-4">
+                  <span class="text-lg font-bold text-primary">$249.00</span>
+                  <span class="text-xs text-on-surface-variant font-medium"
+                    >Available in 3 colors</span
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Product Card 2 -->
+            <div
+              class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm group hover:shadow-xl transition-all duration-300"
+            >
+              <div class="aspect-[4/5] relative bg-surface-container-low">
+                <img
+                  alt="Headphones"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Professional studio headphones on a wooden surface with warm side lighting and a shallow depth of field"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqari-91kFZoNKQiu_xDDHOD91s1ctsn8jSY3Y80rDhfbpAWBvvr5_PS68B9qSNKeSnXaPryJKcMvu6b3ViA8w58DTz6Xrh4Uo3K4nxLoSyHafCXlT5LkPKBidRYQdwQWW0OBda-LfwsoLnu03ufFwfaCeZmgZH1oNsqKK-BH0D0LK6vSHwRPBqUAmBHHvwazypzlwiIQQ-K5KwY3C4i3KdOABA2Yh9nmPBO8MCIfYAkrMeJWIT1cJ-SsGvXZ8eRSWI9GIJ8dL8ObQ"
+                />
+                <button
+                  class="absolute bottom-4 right-4 bg-primary text-on-primary p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0 duration-300"
+                >
+                  <span
+                    class="material-symbols-outlined"
+                    data-icon="add_shopping_cart"
+                    >add_shopping_cart</span
+                  >
+                </button>
+              </div>
+              <div class="p-6">
+                <span
+                  class="text-xs font-bold text-secondary tracking-wider uppercase"
+                  >Best Seller</span
+                >
+                <h3 class="text-on-surface font-semibold mt-1">
+                  Aural S1 Headphones
+                </h3>
+                <div class="flex justify-between items-center mt-4">
+                  <span class="text-lg font-bold text-primary">$399.00</span>
+                  <div class="flex items-center text-amber-500">
+                    <span
+                      class="material-symbols-outlined scale-75"
+                      data-icon="star"
+                      data-weight="fill"
+                      >star</span
+                    >
+                    <span class="text-xs font-bold ml-1">4.9</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Product Card 3 -->
+            <div
+              class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm group hover:shadow-xl transition-all duration-300"
+            >
+              <div class="aspect-[4/5] relative bg-surface-container-low">
+                <img
+                  alt="Footwear"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Clean white designer sneakers floating in mid-air against a soft lavender background, minimalist aesthetic"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNxQJq-HznJzzqfeISETTBVbUaR0O3cVa7KK2OXhGpKkE2sTge2imqlaiPJeAx_ROd8OkXHw_k-Jg6Mcpxzh-1O7b7zSqffJ0fxztDtrC9zgTbXGd2ATG5MFT-WeiW3Jert5mIi0yG1J9-pmb5Yea_2Cb9ag01k3_4pPD_MDWQ_Z0KTZ4lOldhhxMdaod0_Of0K4UHhCtFcHMc2imiRf0iAJvd5IsJujOkZLoSWyTxwo5kC2vKPjzTdlpdbWN5tEplk0Xl3HHprvLI"
+                />
+                <button
+                  class="absolute bottom-4 right-4 bg-primary text-on-primary p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0 duration-300"
+                >
+                  <span
+                    class="material-symbols-outlined"
+                    data-icon="add_shopping_cart"
+                    >add_shopping_cart</span
+                  >
+                </button>
+              </div>
+              <div class="p-6">
+                <span
+                  class="text-xs font-bold text-secondary tracking-wider uppercase"
+                  >Limited</span
+                >
+                <h3 class="text-on-surface font-semibold mt-1">
+                  Cloud Walker 01
+                </h3>
+                <div class="flex justify-between items-center mt-4">
+                  <span class="text-lg font-bold text-primary">$180.00</span>
+                  <span class="text-xs text-on-surface-variant font-medium"
+                    >Eco-Conscious</span
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Product Card 4 -->
+            <div
+              class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm group hover:shadow-xl transition-all duration-300"
+            >
+              <div class="aspect-[4/5] relative bg-surface-container-low">
+                <img
+                  alt="Desk Accessory"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Designer mechanical watch with exposed gears on a minimal dark marble background with dramatic top light"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbCG9N6w2r32U4loQ5rD7vcITsBZ5dQsmJiMd1PgaUp-5Njg1_8feGBetlEu7MRh-JplffNCqMkfS25QozXuBO9foRJsxcjy0r90F6j4BNn2-f9bsIWODSvLuWHHUORy-ZINr2YNatvzpbAzdMJrv0xBGBR9geNW5ea42g_kOUSZnSY3qaTPxJcla-Cmk-PAEYInE89-b_-UlpVPcx9EmaDXdrlcwN3Hm_DEZt0D0HJgJ1cHHMw3A3sVuyJmgxuYDrojTB11HUQ9Y5"
+                />
+                <button
+                  class="absolute bottom-4 right-4 bg-primary text-on-primary p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0 duration-300"
+                >
+                  <span
+                    class="material-symbols-outlined"
+                    data-icon="add_shopping_cart"
+                    >add_shopping_cart</span
+                  >
+                </button>
+              </div>
+              <div class="p-6">
+                <span
+                  class="text-xs font-bold text-secondary tracking-wider uppercase"
+                  >Heritage</span
+                >
+                <h3 class="text-on-surface font-semibold mt-1">
+                  Manual Wind Timer
+                </h3>
+                <div class="flex justify-between items-center mt-4">
+                  <span class="text-lg font-bold text-primary">$720.00</span>
+                  <span class="text-xs text-on-surface-variant font-medium"
+                    >Certified Craft</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Promo Banner: Minimal Glassmorphism -->
+      <section class="py-24 px-8">
+        <div
+          class="max-w-7xl mx-auto relative rounded-[2.5rem] overflow-hidden bg-primary-container p-12 md:p-24 text-center"
+        >
+          <!-- Background Decorative Gradients -->
+          <div
+            class="absolute top-0 right-0 w-96 h-96 bg-primary-fixed-dim/20 blur-[100px] -mr-48 -mt-48 rounded-full"
+          ></div>
+          <div
+            class="absolute bottom-0 left-0 w-96 h-96 bg-secondary-container/20 blur-[100px] -ml-48 -mb-48 rounded-full"
+          ></div>
+          <div class="relative z-10 max-w-2xl mx-auto">
+            <h2
+              class="text-3xl md:text-5xl font-extrabold text-on-primary-container leading-tight tracking-tight"
+            >
+              Experience Artistry in Every Transaction.
+            </h2>
+            <p class="text-on-primary-container/80 mt-6 text-lg">
+              Join the Digital Atelier circle and receive early access to
+              seasonal drops and exclusive artisan collaborations.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+              <input
+                class="px-6 py-4 rounded-full bg-surface-container-lowest/10 border-none text-white placeholder:text-white/60 focus:ring-2 focus:ring-white/30 backdrop-blur-sm sm:w-80"
+                placeholder="Enter your email"
+                type="email"
+              />
+              <button
+                class="px-8 py-4 bg-white text-primary font-bold rounded-full hover:bg-opacity-90 active:scale-95 transition-all"
+              >
+                Subscribe Now
+              </button>
+            </div>
+            <p
+              class="text-on-primary-container/60 mt-4 text-xs font-medium uppercase tracking-widest"
+            >
+              No spam. Only inspiration.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer Component -->
+    <footer
+      class="bg-slate-100 dark:bg-slate-900 pt-12 pb-8 border-t border-slate-200/20 w-full"
+    >
+      <div
+        class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-4 gap-12"
+      >
+        <div class="space-y-6">
+          <div class="text-xl font-bold text-indigo-700 dark:text-indigo-300">
+            Digital Atelier
+          </div>
+          <p
+            class="text-slate-500 dark:text-slate-400 font-['Inter'] text-sm leading-relaxed"
+          >
+            A curated gallery of the world's finest digital and physical
+            products for the modern discerning creative.
+          </p>
+          <div class="flex space-x-4">
+            <span
+              class="material-symbols-outlined text-slate-400 hover:text-indigo-500 cursor-pointer"
+              data-icon="public"
+              >public</span
+            >
+            <span
+              class="material-symbols-outlined text-slate-400 hover:text-indigo-500 cursor-pointer"
+              data-icon="language"
+              >language</span
+            >
+            <span
+              class="material-symbols-outlined text-slate-400 hover:text-indigo-500 cursor-pointer"
+              data-icon="share"
+              >share</span
+            >
+          </div>
+        </div>
+        <div>
+          <h4
+            class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-wider text-xs"
+          >
+            Shop
+          </h4>
+          <ul class="space-y-4">
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >Categories</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >New Arrivals</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >Best Sellers</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >Collections</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4
+            class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-wider text-xs"
+          >
+            Support
+          </h4>
+          <ul class="space-y-4">
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >Shipping</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >Support</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >Contact</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >Privacy</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4
+            class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-wider text-xs"
+          >
+            About
+          </h4>
+          <ul class="space-y-4">
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >About</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >Journal</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >Sustainability</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-500 transition-colors"
+                href="#"
+                >Careers</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div
+        class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-slate-200/10 flex flex-col md:flex-row justify-between items-center gap-4"
+      >
+        <p class="text-slate-500 dark:text-slate-400 text-xs">
+          © 2024 Digital Atelier. All rights reserved.
+        </p>
+        <div class="flex space-x-6 text-xs text-slate-500 dark:text-slate-400">
+          <a class="hover:text-indigo-500" href="#">Terms of Service</a>
+          <a class="hover:text-indigo-500" href="#">Privacy Policy</a>
+          <a class="hover:text-indigo-500" href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
